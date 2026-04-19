@@ -1,0 +1,79 @@
+// Phase 2 data model — defined now so Phase 1 pages/URLs don't need to change.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Detector {
+  id           String              @id @default(cuid())
+  slug         String              @unique
+  name         String
+  shortName    String
+  category     String
+  description  String
+  deposit      Int
+  forRent      Boolean             @default(true)
+  forSale      Boolean             @default(false)
+  retailPrice  Int?
+  published    Boolean             @default(true)
+  bookings     Booking[]
+  availability AvailabilityBlock[]
+  createdAt    DateTime            @default(now())
+  updatedAt    DateTime            @updatedAt
+}
+
+model Customer {
+  id        String    @id @default(cuid())
+  name      String
+  email     String
+  phone     String
+  bookings  Booking[]
+  enquiries Enquiry[]
+  createdAt DateTime  @default(now())
+}
+
+model Booking {
+  id                    String   @id @default(cuid())
+  detector              Detector @relation(fields: [detectorId], references: [id])
+  detectorId            String
+  customer              Customer @relation(fields: [customerId], references: [id])
+  customerId            String
+  startDate             DateTime
+  endDate               DateTime
+  status                String   @default("REQUESTED")
+  priceQuoted           Int
+  depositAmount         Int
+  depositStatus         String   @default("NONE")
+  stripePaymentIntentId String?
+  notes                 String?
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+}
+
+model AvailabilityBlock {
+  id         String   @id @default(cuid())
+  detector   Detector @relation(fields: [detectorId], references: [id])
+  detectorId String
+  startDate  DateTime
+  endDate    DateTime
+  reason     String?
+}
+
+model Enquiry {
+  id            String    @id @default(cuid())
+  type          String
+  name          String
+  email         String
+  phone         String?
+  message       String
+  detectorSlug  String?
+  modelInterest String?
+  customer      Customer? @relation(fields: [customerId], references: [id])
+  customerId    String?
+  createdAt     DateTime  @default(now())
+}
