@@ -17,8 +17,8 @@ const doors = [
     title: "Lost",
     Icon: AlertCircle,
     bg: "bg-alert-600/5",
-    copy: "Ring in the surf. Keys in the sand. Gold buried in the garden. We'll tell you honestly what's recoverable — and help you recover it.",
-    cta: "Tell us what happened",
+    copy: "Ring in the surf. Keys in the sand. Rent the right detector, and you've got a genuine shot at finding it yourself. We'll tell you honestly what's worth searching for.",
+    cta: "Rent a detector to search",
     href: "/lost",
   },
   {

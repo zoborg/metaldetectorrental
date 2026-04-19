@@ -11,7 +11,7 @@ import { LOCATION, BUSINESS } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Lost Something? Detector Hire Sydney",
   description:
-    "Lost a ring, keys, or phone at the beach, park, or garden? We rent metal detectors from Freshwater Beach and give honest advice on what's findable.",
+    "Lost a ring, keys, or phone? Rent a metal detector from Freshwater Surf Club, Sydney and search for it yourself. We'll tell you which detector to grab.",
 };
 
 const scenarios = [
@@ -49,8 +49,8 @@ export default function LostLandingPage() {
   return (
     <>
       <SchemaService
-        name="Metal Detector Lost Item Recovery"
-        description="Rent a metal detector to find lost rings, keys, phones, and jewellery at beaches, parks, and gardens across Sydney's Northern Beaches."
+        name="Metal Detector Hire for Lost Item Searches"
+        description="Rent a metal detector to search for lost rings, keys, phones, and jewellery yourself. Based at Freshwater Surf Club, Sydney's Northern Beaches."
         url="/lost"
       />
 
@@ -60,12 +60,12 @@ export default function LostLandingPage() {
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12 items-center">
           <div>
             <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
-              Lost a ring, keys, or phone? We can help.
+              Lost something? Rent a detector and find&nbsp;it.
             </h1>
             <p className="text-lg text-earth-700 leading-relaxed">
-              Tell us where you lost it, and we&apos;ll tell you what&apos;s
-              findable. Not every search works — we&apos;ll be straight with you
-              before you pay a cent.
+              Tell us where you lost it, and we&apos;ll tell you which detector
+              to grab and whether a search is likely to work. We rent you the
+              right gear, show you how to use it, and you go find it yourself.
             </p>
           </div>
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
@@ -87,10 +87,10 @@ export default function LostLandingPage() {
             Lost it today? Near the Northern Beaches?
           </p>
           <p className="text-white/90 mb-4">
-            We&apos;re based at {LOCATION.name}, right on{" "}
+            We&apos;re at {LOCATION.name}, right on{" "}
             {LOCATION.beach}. If you&apos;re near{" "}
-            {LOCATION.nearestSuburbs.join(", ")}, we can probably get you a
-            detector today.
+            {LOCATION.nearestSuburbs.join(", ")}, you could have a detector in
+            your hands today.
           </p>
           <a
             href={`tel:${BUSINESS.phoneInternational}`}
@@ -125,6 +125,31 @@ export default function LostLandingPage() {
         </div>
       </Section>
 
+      {/* Success stories */}
+      <Section bg="bg-sand-100">
+        <h2 className="font-display text-2xl font-bold text-earth-900 mb-6 text-center">
+          People who rented a detector and found what they lost.
+        </h2>
+        <div className="grid gap-6 md:grid-cols-2 max-w-3xl mx-auto">
+          <Card bg="bg-white">
+            <p className="text-gold-500 font-display font-semibold mb-2">The engagement ring</p>
+            <p className="text-earth-700 text-sm leading-relaxed">
+              A couple&apos;s ring slipped off while applying sunscreen, bounced
+              off a rock, and landed in the sand. After two hours searching with
+              a Go-Find 66, her fiance found it. They&apos;d almost given up.
+            </p>
+          </Card>
+          <Card bg="bg-white">
+            <p className="text-gold-500 font-display font-semibold mb-2">The grandmother&apos;s bracelet</p>
+            <p className="text-earth-700 text-sm leading-relaxed">
+              A family heirloom bracelet lost off the back of a boat. They
+              rented the Equinox 900, went underwater, and found it. That
+              bracelet had been in the family for generations.
+            </p>
+          </Card>
+        </div>
+      </Section>
+
       {/* Honest note */}
       <Section bg="bg-sand-50">
         <div className="max-w-2xl mx-auto text-center">
@@ -134,7 +159,7 @@ export default function LostLandingPage() {
           <p className="text-earth-700 leading-relaxed mb-6">
             Some things are genuinely hard to find — deep water, heavy surf,
             inside a house full of nails. We&apos;d rather tell you that upfront
-            than let you pay for a rental that won&apos;t help. Click through to
+            than rent you a detector that won&apos;t help. Click through to
             your scenario and we&apos;ll give you the real picture.
           </p>
           <Button href={`tel:${BUSINESS.phoneInternational}`} variant="primary">

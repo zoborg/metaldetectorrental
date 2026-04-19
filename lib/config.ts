@@ -10,6 +10,7 @@ export const LOCATION = {
 
 export const BUSINESS = {
   name: "Metal Detector Hire",
+  owner: "Jamie Scott",
   phone: "0423 197 320",
   phoneInternational: "+61423197320",
   email: "hello@metaldetectorhire.com.au",
