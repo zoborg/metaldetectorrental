@@ -9,8 +9,8 @@ const doors = [
     title: "Rent",
     Icon: Search,
     bg: "bg-sand-100",
-    copy: "A weekend in the goldfields. A day at the beach. A serious underwater hunt. Pick the right unit, grab it from the surf club, and get on with it.",
-    cta: "See the gear",
+    copy: "Minelab detectors from $50/day. A weekend in the goldfields. A day at the beach. A serious underwater hunt. Pick the right one, grab it from the surf club, and get on with it.",
+    cta: "See detectors & prices",
     href: "/rent",
   },
   {
@@ -18,7 +18,7 @@ const doors = [
     Icon: AlertCircle,
     bg: "bg-alert-600/5",
     copy: "Ring in the surf. Keys in the sand. Gold buried in the garden. We'll tell you honestly what's recoverable — and help you recover it.",
-    cta: "Start here",
+    cta: "Tell us what happened",
     href: "/lost",
   },
   {
@@ -33,8 +33,8 @@ const doors = [
     title: "Buy",
     Icon: ShoppingBag,
     bg: "bg-surf-600/8",
-    copy: "Thinking about a serious detector? Sydney has no proper Minelab specialist — so we'll help. Try it before you buy, and we'll credit the rental against the purchase.",
-    cta: "Buy or demo",
+    copy: "Thinking about a serious detector? Sydney has no proper Minelab specialist — so we're filling the gap. Try before you buy, and we'll credit the rental against the price.",
+    cta: "Get honest advice",
     href: "/buy",
   },
 ] as const;

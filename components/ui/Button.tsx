@@ -18,7 +18,7 @@ const variants = {
   secondary:
     "border-2 border-bush-600 text-bush-600 hover:bg-bush-600 hover:text-white focus-visible:ring-bush-600",
   alert:
-    "bg-alert-600 text-white hover:bg-red-800 focus-visible:ring-alert-600",
+    "bg-alert-600 text-white hover:bg-alert-600/85 focus-visible:ring-alert-600",
 };
 
 const sizes = {

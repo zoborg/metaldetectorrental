@@ -38,11 +38,11 @@ export default function RentPage() {
         <Breadcrumbs items={[{ label: "Rent" }]} />
         <div className="mx-auto max-w-3xl text-center">
           <h1 className="font-display text-4xl font-bold text-earth-900 md:text-5xl">
-            Three detectors. Pick yours.
+            Rent a Minelab detector from $50/day
           </h1>
           <p className="mt-6 text-xl text-earth-700 leading-relaxed">
-            All Minelab. All maintained. All ready for pickup from{" "}
-            {LOCATION.name} — with a demo on the beach before you leave.
+            Three models. All maintained. Pickup from{" "}
+            {LOCATION.name} with a free demo on the sand before you leave.
           </p>
         </div>
       </Section>

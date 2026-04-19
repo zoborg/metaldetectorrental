@@ -9,7 +9,7 @@ import Button from "@/components/ui/Button";
 import { LOCATION, BUSINESS } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "Lost Something? Metal Detector Recovery Sydney | Freshwater-based",
+  title: "Lost a Ring or Keys? Metal Detector Hire Sydney | Freshwater Beach",
   description:
     "Lost a ring, keys, or phone at the beach, park, or garden? We rent metal detectors from Freshwater Beach and give honest advice on what's findable.",
 };
@@ -60,11 +60,12 @@ export default function LostLandingPage() {
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12 items-center">
           <div>
             <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
-              Lost something?
+              Lost a ring, keys, or phone? We can help.
             </h1>
             <p className="text-lg text-earth-700 leading-relaxed">
-              Tell us where, and we&apos;ll tell you what&apos;s possible. Not
-              every search works — we&apos;ll be honest before you pay.
+              Tell us where you lost it, and we&apos;ll tell you what&apos;s
+              findable. Not every search works — we&apos;ll be straight with you
+              before you pay a cent.
             </p>
           </div>
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
@@ -83,7 +84,7 @@ export default function LostLandingPage() {
       <Section bg="bg-surf-600" className="py-8 md:py-10">
         <div className="text-white text-center">
           <p className="text-xl md:text-2xl font-display font-bold mb-2">
-            Lost it recently? Near a Northern Beaches beach?
+            Lost it today? Near the Northern Beaches?
           </p>
           <p className="text-white/90 mb-4">
             We&apos;re based at {LOCATION.name}, right on{" "}

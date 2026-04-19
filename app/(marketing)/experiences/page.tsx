@@ -61,11 +61,11 @@ export default function ExperiencesLandingPage() {
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12 items-center">
           <div>
             <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
-              Proper treasure. Real detectors. Actual digging.
+              Beach treasure hunts on Freshwater Beach, Sydney
             </h1>
             <p className="text-lg text-earth-700 leading-relaxed">
-              Not a simulated experience. Not a screen. Real metal detectors on
-              a real beach, finding actual things buried in the sand. Kids love
+              Not a simulated experience. Not a screen. Real Minelab detectors on
+              a real beach, finding actual things we&apos;ve buried in the sand. Kids love
               it. Adults love it more than they expect to.
             </p>
           </div>
@@ -157,11 +157,11 @@ export default function ExperiencesLandingPage() {
       <Section id="enquire">
         <div className="max-w-2xl mx-auto">
           <h2 className="font-display text-3xl font-bold text-earth-900 mb-2 text-center">
-            Enquire about an experience
+            Book your treasure hunt
           </h2>
           <p className="text-earth-700 text-center mb-8">
-            Tell us what you&apos;re after and we&apos;ll get back to you within
-            24 hours. No commitment, just a chat.
+            Tell us the date, group size, and what you&apos;re after. We&apos;ll
+            get back to you within 24 hours.
           </p>
           <ExperienceEnquiryForm />
         </div>

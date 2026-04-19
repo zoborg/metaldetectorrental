@@ -55,13 +55,13 @@ export default function BuyPage() {
         <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8">
           <Breadcrumbs items={[{ label: "Buy" }]} />
           <h1 className="font-display text-4xl font-bold sm:text-5xl lg:text-6xl">
-            Thinking about buying a detector&nbsp;in&nbsp;Sydney?
+            Buy a Minelab detector in Sydney — with honest advice first.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-white/80 leading-relaxed">
-            There isn&apos;t a proper Minelab specialist in Sydney. No one who
-            actually uses the gear, knows the beaches, and can give you an
-            honest opinion before you drop thousands. We&apos;re working on
-            changing that.
+            There&apos;s no proper Minelab specialist in Sydney. No one who
+            actually uses the gear, knows the beaches, and can give you a
+            straight opinion before you drop thousands. We&apos;re changing
+            that.
           </p>
         </div>
       </section>
@@ -175,11 +175,11 @@ export default function BuyPage() {
       <Section bg="bg-sand-50" id="enquiry">
         <div className="max-w-2xl mx-auto">
           <h2 className="font-display text-3xl font-bold text-earth-900">
-            Interested? Let&apos;s chat.
+            Tell us what you&apos;re after
           </h2>
           <p className="mt-3 text-earth-700 leading-relaxed">
-            Tell us what you&apos;re thinking and we&apos;ll get back to you
-            with honest advice. No obligation, no sales pitch.
+            Drop us a line — what you want to detect, where, and your budget.
+            We&apos;ll come back with honest advice. No obligation, no sales pitch.
           </p>
           <div className="mt-8">
             <BuyEnquiryForm />

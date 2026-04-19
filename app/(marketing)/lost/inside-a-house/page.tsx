@@ -58,11 +58,12 @@ export default function InsideAHousePage() {
         />
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
-            Usually, a detector won&apos;t help.
+            Can you use a metal detector inside a house? Usually, no.
           </h1>
           <p className="text-lg text-earth-700 leading-relaxed">
             We know that&apos;s not what you want to hear. But we&apos;d rather
-            be straight with you than rent you a detector that won&apos;t work.
+            be straight with you than take your money for a detector that
+            won&apos;t work indoors.
           </p>
         </div>
       </Section>

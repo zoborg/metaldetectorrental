@@ -41,11 +41,13 @@ export default function ExperienceEnquiryForm({
           name: data.get("name"),
           email: data.get("email"),
           phone: data.get("phone"),
-          experience: data.get("experience"),
-          date: data.get("date"),
-          groupSize: data.get("group-size"),
-          location: data.get("location"),
-          notes: data.get("notes"),
+          message: data.get("notes") || "Experience enquiry",
+          extra: {
+            "Experience type": data.get("experience") as string,
+            "Preferred date": data.get("date") as string,
+            "Group size": data.get("group-size") as string,
+            "Location": data.get("location") as string,
+          },
         }),
       });
 

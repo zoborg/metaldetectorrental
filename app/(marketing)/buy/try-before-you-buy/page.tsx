@@ -59,11 +59,10 @@ export default function TryBeforeYouBuyPage() {
 
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl font-bold text-earth-900 sm:text-5xl">
-            The only sensible way to spend $3k&ndash;$15k on a&nbsp;detector.
+            Try before you buy: rent a Minelab for a week, then&nbsp;decide.
           </h1>
           <p className="mt-6 text-xl text-earth-700 leading-relaxed">
-            Rent one. Use it for a week. On a real beach or a real goldfield.
-            Then decide.
+            Use it on a real beach or a real goldfield — not for five minutes on shop carpet. If you buy within 30 days, the rental fee comes off the price.
           </p>
         </div>
       </Section>

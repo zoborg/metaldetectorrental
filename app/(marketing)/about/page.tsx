@@ -6,7 +6,7 @@ import Button from "@/components/ui/Button";
 import { LOCATION, BUSINESS } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "About | Metal Detector Hire Sydney | Freshwater Surf Club",
+  title: "About Us | Metal Detector Hire Sydney | Freshwater Surf Club",
   description:
     "One-person metal detector rental business based at Freshwater Surf Club on Sydney's Northern Beaches. Three Minelab detectors, a free demo on the sand, and honest advice.",
 };
@@ -18,7 +18,7 @@ export default function AboutPage() {
         <Container narrow>
           <Breadcrumbs items={[{ label: "About" }]} />
           <h1 className="font-display text-4xl font-bold text-earth-900 md:text-5xl mb-8">
-            About
+            One bloke, three detectors, Freshwater&nbsp;Beach.
           </h1>
 
           {/* Owner photo placeholder */}

@@ -6,8 +6,8 @@ export default function LocationStrip() {
     <div className="bg-surf-600 text-white py-3">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2 text-sm sm:text-base">
         <p>
-          Based at {LOCATION.name}, Sydney. Pickup from the club, 20 paces from
-          the beach.
+          Based at {LOCATION.name}, {LOCATION.region}. Pickup from the club, demo on the sand, 20 paces from
+          the water.
         </p>
         <Link
           href="/visit"

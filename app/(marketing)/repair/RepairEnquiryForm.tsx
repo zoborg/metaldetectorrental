@@ -35,9 +35,11 @@ export default function RepairEnquiryForm() {
           name: data.get("name"),
           email: data.get("email"),
           phone: data.get("phone"),
-          model: data.get("model"),
-          issue: data.get("issue"),
-          age: data.get("age"),
+          message: data.get("issue") || "Repair enquiry",
+          extra: {
+            "Detector model": data.get("model") as string,
+            "How old": data.get("age") as string,
+          },
         }),
       });
 
