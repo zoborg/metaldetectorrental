@@ -24,6 +24,22 @@ export const metadata: Metadata = {
   description:
     "Rent, recover, or explore with Minelab detectors in Sydney. Based at Freshwater Surf Club on the Northern Beaches. Test on the sand before you leave.",
   metadataBase: new URL("https://metaldetectorhire.com.au"),
+  openGraph: {
+    type: "website",
+    locale: "en_AU",
+    siteName: "Metal Detector Hire",
+    images: [
+      {
+        url: "/images/og/og-default.svg",
+        width: 1200,
+        height: 630,
+        alt: "Metal Detector Hire — Freshwater Surf Club, Sydney",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({
