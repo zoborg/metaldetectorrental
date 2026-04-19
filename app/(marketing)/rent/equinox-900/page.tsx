@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Section from "@/components/shared/Section";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import DetectorPage from "@/components/rental/DetectorPage";
@@ -55,6 +56,32 @@ export default function Equinox900Page() {
           </div>
         </Section>
       </DetectorPage>
+
+      {/* Helpful reading */}
+      <Section>
+        <div className="mx-auto max-w-3xl rounded-lg border border-sand-200 bg-sand-50 p-6">
+          <h3 className="font-display text-lg font-semibold text-earth-900">
+            Helpful reading
+          </h3>
+          <ul className="mt-3 space-y-2 text-bush-600">
+            <li>
+              <Link href="/guides/best-beaches-metal-detecting-sydney" className="underline hover:text-bush-700">
+                Best beaches for detecting in Sydney
+              </Link>
+            </li>
+            <li>
+              <Link href="/guides/how-to-find-a-lost-ring-on-the-beach" className="underline hover:text-bush-700">
+                How to find a lost ring on the beach
+              </Link>
+            </li>
+            <li>
+              <Link href="/guides/gold-monster-vs-equinox" className="underline hover:text-bush-700">
+                Gold Monster 1000 vs Equinox 900
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </Section>
 
       <TryBeforeYouBuyBanner />
     </>

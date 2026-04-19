@@ -118,7 +118,7 @@ export default function GardenPage() {
               is the one. It picks up things other detectors miss — but it also
               picks up more junk, so patience helps.
             </p>
-            <Button href="/rent" size="sm">
+            <Button href="/rent/gold-monster-1000" size="sm">
               Check availability
             </Button>
           </Card>
@@ -136,7 +136,7 @@ export default function GardenPage() {
               you&apos;re looking for something bigger (keys, a tool, buried
               tin), this handles the ground conditions better.
             </p>
-            <Button href="/rent" size="sm">
+            <Button href="/rent/equinox-900" size="sm">
               Check availability
             </Button>
           </Card>

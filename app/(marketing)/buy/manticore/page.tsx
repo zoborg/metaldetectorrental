@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import Section from "@/components/shared/Section";
 import BuyEnquiryForm from "@/components/buy/BuyEnquiryForm";
+import TryBeforeYouBuyBanner from "@/components/buy/TryBeforeYouBuyBanner";
 
 export const metadata: Metadata = {
   title: "Minelab Manticore | Buy Advice & Try Before You Buy | Sydney",
@@ -129,6 +130,8 @@ export default function ManticorePage() {
           </ul>
         </div>
       </Section>
+
+      <TryBeforeYouBuyBanner />
 
       {/* Enquiry form */}
       <Section id="enquiry">

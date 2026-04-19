@@ -104,7 +104,7 @@ export default function DetectorPage({ detector, children }: DetectorPageProps) 
       {/* Booking form */}
       <Section bg="bg-sand-50" id="book">
         <div className="mx-auto max-w-2xl">
-          <RequestToBookForm detectorSlug={detector.slug} />
+          <RequestToBookForm detectorSlug={detector.slug} detectorName={detector.name} />
         </div>
       </Section>
     </>

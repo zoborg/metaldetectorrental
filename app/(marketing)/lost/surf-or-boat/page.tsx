@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Section from "@/components/shared/Section";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaService from "@/components/shared/SchemaService";
@@ -142,20 +143,20 @@ export default function SurfOrBoatPage() {
             </h3>
             <ul className="space-y-3 text-earth-700">
               <li className="flex justify-between border-b border-sand-100 pb-2">
-                <span>Half day (4 hrs)</span>
-                <span className="font-semibold text-earth-900">$79</span>
+                <span>24 hours</span>
+                <span className="font-semibold text-earth-900">$100</span>
               </li>
               <li className="flex justify-between border-b border-sand-100 pb-2">
-                <span>Full day</span>
-                <span className="font-semibold text-earth-900">$119</span>
+                <span>Long weekend (Thu–Tue)</span>
+                <span className="font-semibold text-earth-900">$150</span>
               </li>
               <li className="flex justify-between border-b border-sand-100 pb-2">
-                <span>Weekend</span>
-                <span className="font-semibold text-earth-900">$179</span>
+                <span>Full week</span>
+                <span className="font-semibold text-earth-900">$250</span>
               </li>
               <li className="flex justify-between">
                 <span>Bond (refundable)</span>
-                <span className="font-semibold text-earth-900">$200</span>
+                <span className="font-semibold text-earth-900">$250</span>
               </li>
             </ul>
           </Card>
@@ -178,6 +179,12 @@ export default function SurfOrBoatPage() {
             Shallow water — knee-deep, calm conditions, sandy bottom? That&apos;s
             very doable. Plenty of people find rings in the shallows every
             weekend. The Equinox 900 is built for exactly this.
+          </p>
+          <p className="mt-6 text-sm text-earth-600">
+            Read our guide:{" "}
+            <Link href="/guides/how-to-find-a-lost-ring-on-the-beach" className="text-bush-600 underline hover:text-bush-700">
+              How to find a lost ring on the beach
+            </Link>
           </p>
         </div>
       </Section>

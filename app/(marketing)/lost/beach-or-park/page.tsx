@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Section from "@/components/shared/Section";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaService from "@/components/shared/SchemaService";
@@ -117,7 +118,7 @@ export default function BeachOrParkPage() {
               near the waterline. You&apos;ll be detecting within two minutes of
               opening the case.
             </p>
-            <Button href="/rent" size="sm">
+            <Button href="/rent/go-find-66" size="sm">
               Check availability
             </Button>
           </Card>
@@ -134,7 +135,7 @@ export default function BeachOrParkPage() {
               If your item went in near the water&apos;s edge or the sand is
               damp, this is the one. Waterproof to the coil, too.
             </p>
-            <Button href="/rent" size="sm">
+            <Button href="/rent/equinox-900" size="sm">
               Check availability
             </Button>
           </Card>
@@ -167,6 +168,12 @@ export default function BeachOrParkPage() {
           <Button href="/rent" size="lg">
             Pick a detector &rarr;
           </Button>
+          <p className="mt-6 text-sm text-earth-600">
+            Read our guide:{" "}
+            <Link href="/guides/how-to-find-a-lost-ring-on-the-beach" className="text-bush-600 underline hover:text-bush-700">
+              How to find a lost ring on the beach
+            </Link>
+          </p>
         </div>
       </Section>
     </>

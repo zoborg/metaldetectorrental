@@ -5,15 +5,18 @@ import Input from "@/components/ui/Input";
 import Textarea from "@/components/ui/Textarea";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
+import { BUSINESS } from "@/lib/config";
 
 type RequestToBookFormProps = {
   detectorSlug?: string;
+  detectorName?: string;
 };
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
 export default function RequestToBookForm({
   detectorSlug,
+  detectorName,
 }: RequestToBookFormProps) {
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -91,6 +94,11 @@ export default function RequestToBookForm({
       <h3 className="font-display text-2xl font-bold text-earth-900">
         Request a booking
       </h3>
+      {detectorName && (
+        <p className="mt-1 text-sm font-semibold text-earth-700">
+          Booking: {detectorName}
+        </p>
+      )}
       <form onSubmit={handleSubmit} className="mt-6 space-y-4">
         <Input label="Name" name="name" required autoComplete="name" />
         <Input
@@ -129,6 +137,15 @@ export default function RequestToBookForm({
         <p className="text-xs text-earth-700/60">
           We&apos;ll reply within a few hours to confirm availability. No
           payment taken yet — deposit is collected at pickup.
+        </p>
+        <p className="mt-3 text-sm text-earth-700">
+          Prefer to call? Ring{" "}
+          <a
+            href={`tel:${BUSINESS.phoneInternational}`}
+            className="font-semibold text-surf-600 underline underline-offset-2 hover:text-surf-700"
+          >
+            {BUSINESS.phone}
+          </a>
         </p>
       </form>
     </Card>

@@ -3,6 +3,7 @@ import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import Section from "@/components/shared/Section";
 import Card from "@/components/ui/Card";
 import BuyEnquiryForm from "@/components/buy/BuyEnquiryForm";
+import TryBeforeYouBuyBanner from "@/components/buy/TryBeforeYouBuyBanner";
 
 export const metadata: Metadata = {
   title: "Minelab GPZ 8000 | Buy Advice & Try Before You Buy | Sydney",
@@ -128,6 +129,8 @@ export default function GPZ8000Page() {
           </ul>
         </div>
       </Section>
+
+      <TryBeforeYouBuyBanner />
 
       {/* Enquiry form */}
       <Section bg="bg-sand-50" id="enquiry">

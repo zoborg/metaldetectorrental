@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Section from "@/components/shared/Section";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import Card from "@/components/ui/Card";
@@ -7,6 +8,7 @@ import Button from "@/components/ui/Button";
 import TryBeforeYouBuyBanner from "@/components/buy/TryBeforeYouBuyBanner";
 import { LOCATION } from "@/lib/config";
 import { detectors } from "@/lib/detectors";
+import SchemaFAQ from "@/components/shared/SchemaFAQ";
 
 export const metadata: Metadata = {
   title:
@@ -30,9 +32,16 @@ const faqs = [
   },
 ];
 
+const faqItems = faqs.map((faq) => ({
+  question: faq.q,
+  answer: faq.a,
+}));
+
 export default function RentPage() {
   return (
     <>
+      <SchemaFAQ items={faqItems} />
+
       {/* Hero */}
       <Section>
         <Breadcrumbs items={[{ label: "Rent" }]} />
@@ -103,6 +112,79 @@ export default function RentPage() {
               </Card>
             );
           })}
+        </div>
+      </Section>
+
+      {/* Quick comparison */}
+      <Section>
+        <div className="mx-auto max-w-4xl">
+          <h2 className="font-display text-3xl font-bold text-earth-900 mb-8">
+            Quick comparison
+          </h2>
+          <div className="overflow-x-auto rounded-lg border border-sand-200">
+            <table className="w-full text-sm text-earth-700">
+              <thead>
+                <tr className="bg-sand-100">
+                  <th className="px-4 py-3 text-left font-display font-semibold text-earth-900"></th>
+                  <th className="px-4 py-3 text-left font-display font-semibold text-earth-900">
+                    <Link href="/rent/go-find-66" className="text-bush-600 hover:text-bush-700 underline">Go-Find 66</Link>
+                  </th>
+                  <th className="px-4 py-3 text-left font-display font-semibold text-earth-900">
+                    <Link href="/rent/gold-monster-1000" className="text-bush-600 hover:text-bush-700 underline">Gold Monster 1000</Link>
+                  </th>
+                  <th className="px-4 py-3 text-left font-display font-semibold text-earth-900">
+                    <Link href="/rent/equinox-900" className="text-bush-600 hover:text-bush-700 underline">Equinox 900</Link>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-sand-200">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Best for</td>
+                  <td className="px-4 py-3">Beaches, parks, kids</td>
+                  <td className="px-4 py-3">Gold prospecting</td>
+                  <td className="px-4 py-3">Underwater, wet sand</td>
+                </tr>
+                <tr className="border-t border-sand-200 bg-sand-50">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Waterproof</td>
+                  <td className="px-4 py-3">No</td>
+                  <td className="px-4 py-3">Coil only</td>
+                  <td className="px-4 py-3">Yes (5m)</td>
+                </tr>
+                <tr className="border-t border-sand-200">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Day rate</td>
+                  <td className="px-4 py-3">$50</td>
+                  <td className="px-4 py-3">$100</td>
+                  <td className="px-4 py-3">$100</td>
+                </tr>
+                <tr className="border-t border-sand-200 bg-sand-50">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Weekend</td>
+                  <td className="px-4 py-3">$100</td>
+                  <td className="px-4 py-3">$150</td>
+                  <td className="px-4 py-3">$150</td>
+                </tr>
+                <tr className="border-t border-sand-200">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Week</td>
+                  <td className="px-4 py-3">$150</td>
+                  <td className="px-4 py-3">$250</td>
+                  <td className="px-4 py-3">$250</td>
+                </tr>
+                <tr className="border-t border-sand-200 bg-sand-50">
+                  <td className="px-4 py-3 font-semibold text-earth-900">Deposit</td>
+                  <td className="px-4 py-3">$100</td>
+                  <td className="px-4 py-3">$250</td>
+                  <td className="px-4 py-3">$250</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-6 rounded-lg bg-sand-50 border border-sand-200 p-5">
+            <p className="font-display font-semibold text-earth-900 mb-2">Not sure?</p>
+            <p className="text-earth-700 leading-relaxed">
+              The Go-Find 66 is right for most beach and park searches. If you&apos;re
+              heading to the goldfields, grab the Gold Monster. If you need to go
+              underwater or into wet sand, the Equinox 900 is the one.
+            </p>
+          </div>
         </div>
       </Section>
 

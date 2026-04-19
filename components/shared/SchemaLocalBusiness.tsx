@@ -41,6 +41,15 @@ export default function SchemaLocalBusiness() {
       ],
       description: "By appointment",
     },
+    image: `${BUSINESS.url}/images/logo.svg`,
+    logo: `${BUSINESS.url}/images/logo.svg`,
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: -33.7817,
+      longitude: 151.2863,
+    },
+    // sameAs: placeholder for Google Business Profile and social links once set up
+    sameAs: [],
     priceRange: "$$",
   };
 
