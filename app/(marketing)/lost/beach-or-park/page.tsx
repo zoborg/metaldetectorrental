@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import SchemaService from "@/components/shared/SchemaService";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
-import { BUSINESS } from "@/lib/config";
+import { BUSINESS, LOCATION } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Lost Something at the Beach or Park? | Metal Detector Hire Sydney",
@@ -35,7 +35,7 @@ const steps = [
   },
   {
     title: "Call us",
-    detail: `Ring ${BUSINESS.phone}. We'll ask a few questions, tell you which detector to grab, and get you set up fast. We're at Freshwater Beach so if you're nearby, it's quick.`,
+    detail: `Ring ${BUSINESS.phone}. We'll ask a few questions, tell you which detector to grab, and get you set up fast. We're at ${LOCATION.beach} so if you're nearby, it's quick.`,
   },
 ];
 

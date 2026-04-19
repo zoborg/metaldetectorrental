@@ -175,10 +175,10 @@ export default function TryBeforeYouBuyPage() {
             Pick the rental that matches what you&apos;re thinking about buying.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <Button href="/rent" size="lg">
+            <Button href="/rent/gold-monster-1000" size="lg">
               Rent a Gold Monster 1000 &rarr;
             </Button>
-            <Button href="/rent" variant="secondary" size="lg">
+            <Button href="/rent/equinox-900" variant="secondary" size="lg">
               Rent an Equinox 900 &rarr;
             </Button>
           </div>

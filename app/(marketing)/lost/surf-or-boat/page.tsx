@@ -126,7 +126,7 @@ export default function SurfOrBoatPage() {
               control pod beyond about a metre — it&apos;s water-resistant, not
               a dive unit.
             </p>
-            <Button href="/rent" size="lg">
+            <Button href="/rent/equinox-900" size="lg">
               Check Equinox 900 availability
             </Button>
           </div>

@@ -32,9 +32,9 @@ export default function TrustStrip() {
         {trustPoints.map((point) => (
           <div key={point.title} className="flex flex-col items-start">
             <point.Icon className="h-8 w-8 text-bush-600 mb-3" />
-            <h3 className="font-display text-lg font-semibold text-earth-900">
+            <p className="font-display text-lg font-semibold text-earth-900">
               {point.title}
-            </h3>
+            </p>
             <p className="mt-1 text-earth-700 leading-relaxed">{point.copy}</p>
           </div>
         ))}
