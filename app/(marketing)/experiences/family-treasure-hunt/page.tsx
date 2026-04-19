@@ -8,7 +8,7 @@ import ExperienceEnquiryForm from "../ExperienceEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Family Treasure Hunt | Freshwater Beach | Metal Detector Hire Sydney",
+    "Family Treasure Hunt Sydney | From $300",
   description:
     "A Sunday that beats another lunch. Real metal detectors, buried treasure on Freshwater Beach. Fun for all ages. From $300.",
 };

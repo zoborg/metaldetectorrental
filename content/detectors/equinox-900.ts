@@ -28,7 +28,7 @@ export const equinox900 = {
   ],
   notFor: [],
   metaTitle:
-    "Minelab Equinox 900 Hire Sydney | Waterproof Detector $100/day | Freshwater",
+    "Equinox 900 Hire Sydney | Waterproof $100/day",
   metaDescription:
     "Rent the Minelab Equinox 900 in Sydney. Fully waterproof to 5m. Wet sand, surf, underwater. $100/day, $250/week. Pickup from Freshwater Surf Club.",
 };

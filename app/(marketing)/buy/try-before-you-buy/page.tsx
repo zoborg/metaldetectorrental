@@ -8,7 +8,7 @@ import BuyEnquiryForm from "@/components/buy/BuyEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Try Before You Buy | Rent a Minelab Detector Before Buying | Sydney",
+    "Try Before You Buy | Minelab Rental Sydney",
   description:
     "Rent a real Minelab detector for a week before you buy. Use it on a real beach or goldfield. Rental fee comes off the purchase price within 30 days.",
 };

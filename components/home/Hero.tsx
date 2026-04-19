@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
-import { LOCATION } from "@/lib/config";
+import { BUSINESS, LOCATION } from "@/lib/config";
 
 export default function Hero() {
   return (
@@ -32,6 +32,16 @@ export default function Hero() {
             Lost something?
           </Button>
         </div>
+        <p className="mt-4 text-sand-200 text-sm">
+          Or text{" "}
+          <a
+            href={`tel:${BUSINESS.phoneInternational}`}
+            className="text-white underline underline-offset-2"
+          >
+            {BUSINESS.phone}
+          </a>
+          {" "}&mdash; we reply fast.
+        </p>
       </div>
     </section>
   );

@@ -28,7 +28,7 @@ export const goFind66 = {
     "Underwater (use the Equinox 900)",
   ],
   metaTitle:
-    "Minelab Go-Find 66 Hire Sydney | Beach Detector $50/day | Freshwater",
+    "Go-Find 66 Hire Sydney | $50/day",
   metaDescription:
     "Rent the Minelab Go-Find 66 in Sydney from $50. Perfect for beach, park and garden detecting. Light, easy to use, great for kids. Pickup from Freshwater Surf Club.",
 };

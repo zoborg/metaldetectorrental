@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- Metal detector icon -->
+  <g transform="translate(10, 10)">
+    <!-- Detector coil (circle) -->
+    <ellipse cx="28" cy="68" rx="22" ry="14" fill="none" stroke="#2F6B3D" stroke-width="3" transform="rotate(-15, 28, 68)"/>
+    <!-- Detector shaft -->
+    <line x1="40" y1="58" x2="70" y2="12" stroke="#2F6B3D" stroke-width="3" stroke-linecap="round"/>
+    <!-- Handle -->
+    <path d="M 68 14 Q 78 6 80 16 L 76 22" fill="none" stroke="#2F6B3D" stroke-width="3" stroke-linecap="round"/>
+    <!-- Signal waves -->
+    <path d="M 14 52 Q 8 48 14 44" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 8 54 Q 0 48 8 42" fill="none" stroke="#C9A227" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- Text: METAL DETECTOR HIRE -->
+  <text x="105" y="42" font-family="Georgia, 'Times New Roman', serif" font-weight="600" font-size="26" fill="#1F1710" letter-spacing="2.5">METAL DETECTOR HIRE</text>
+
+  <!-- Subtitle: Freshwater · Sydney -->
+  <text x="105" y="68" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="14" fill="#1F5C7A" letter-spacing="3">FRESHWATER · SYDNEY</text>
+
+  <!-- Subtle beach line -->
+  <path d="M 105 78 Q 160 74 220 78 Q 280 82 340 78 Q 370 76 395 78" fill="none" stroke="#D9CBA9" stroke-width="1.5" opacity="0.6"/>
+</svg>

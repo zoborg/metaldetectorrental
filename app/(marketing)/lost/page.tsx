@@ -9,7 +9,7 @@ import Button from "@/components/ui/Button";
 import { LOCATION, BUSINESS } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "Lost a Ring or Keys? Metal Detector Hire Sydney | Freshwater Beach",
+  title: "Lost Something? Detector Hire Sydney",
   description:
     "Lost a ring, keys, or phone at the beach, park, or garden? We rent metal detectors from Freshwater Beach and give honest advice on what's findable.",
 };

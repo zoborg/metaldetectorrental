@@ -9,7 +9,7 @@ import BuyEnquiryForm from "@/components/buy/BuyEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Buy a Metal Detector in Sydney | Minelab Specialist Advice | Freshwater",
+    "Buy a Minelab in Sydney | Specialist Advice",
   description:
     "Honest buying advice for Minelab detectors in Sydney. Try before you buy with real beach and goldfield rentals. GPZ 8000, Manticore, Equinox — no sales pressure.",
 };

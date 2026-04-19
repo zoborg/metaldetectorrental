@@ -37,7 +37,7 @@ export const goldMonster1000 = {
     "Large, deep relics (not what it's tuned for)",
   ],
   metaTitle:
-    "Minelab Gold Monster 1000 Hire Sydney | Prospecting $100/day | Freshwater",
+    "Gold Monster 1000 Hire | $100/day",
   metaDescription:
     "Rent the Minelab Gold Monster 1000 in Sydney. Purpose-built for gold prospecting and finding rings. $100/day, $250/week. Free gold pan. Pickup from Freshwater Surf Club.",
 };

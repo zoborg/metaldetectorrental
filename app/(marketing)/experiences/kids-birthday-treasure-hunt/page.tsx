@@ -9,7 +9,7 @@ import ExperienceEnquiryForm from "../ExperienceEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Kids Birthday Treasure Hunt | Freshwater Beach | Metal Detector Hire Sydney",
+    "Kids Birthday Treasure Hunt | Freshwater Beach",
   description:
     "A kids' birthday party they'll actually remember. Real metal detectors, buried treasure, and actual digging on Freshwater Beach. From $500 for up to 12 kids.",
 };

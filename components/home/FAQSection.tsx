@@ -1,11 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import Section from "@/components/shared/Section";
 import { LOCATION } from "@/lib/config";
-import { cn } from "@/lib/utils";
 
 const faqs = [
   {
@@ -34,44 +30,6 @@ const faqs = [
   },
 ];
 
-function FAQItem({
-  question,
-  answer,
-}: {
-  question: string;
-  answer: string;
-}) {
-  const [open, setOpen] = useState(false);
-
-  return (
-    <div className="border-b border-sand-200">
-      <button
-        onClick={() => setOpen(!open)}
-        className="w-full flex items-center justify-between py-5 text-left cursor-pointer"
-        aria-expanded={open}
-      >
-        <span className="font-display text-lg font-semibold text-earth-900 pr-4">
-          {question}
-        </span>
-        <ChevronDown
-          className={cn(
-            "h-5 w-5 text-earth-700 shrink-0 transition-transform duration-200",
-            open && "rotate-180"
-          )}
-        />
-      </button>
-      <div
-        className={cn(
-          "overflow-hidden transition-all duration-200",
-          open ? "max-h-96 pb-5" : "max-h-0"
-        )}
-      >
-        <p className="text-earth-700 leading-relaxed">{answer}</p>
-      </div>
-    </div>
-  );
-}
-
 export default function FAQSection() {
   return (
     <Section>
@@ -81,12 +39,22 @@ export default function FAQSection() {
         </h2>
 
         <div className="mt-10">
-          {faqs.map((faq) => (
-            <FAQItem
+          {faqs.map((faq, i) => (
+            <details
               key={faq.question}
-              question={faq.question}
-              answer={faq.answer}
-            />
+              className="border-b border-sand-200 group"
+              {...(i === 0 ? { open: true } : {})}
+            >
+              <summary className="flex items-center justify-between py-5 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                <span className="font-display text-lg font-semibold text-earth-900 pr-4">
+                  {faq.question}
+                </span>
+                <ChevronDown className="h-5 w-5 text-earth-700 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+              </summary>
+              <div className="pb-5">
+                <p className="text-earth-700 leading-relaxed">{faq.answer}</p>
+              </div>
+            </details>
           ))}
         </div>
 

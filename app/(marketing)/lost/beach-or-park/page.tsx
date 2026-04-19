@@ -55,6 +55,11 @@ export default function BeachOrParkPage() {
             { label: "Beach or park" },
           ]}
         />
+        <div className="mb-8 rounded-lg bg-surf-600 p-4 text-center text-white">
+          <p className="font-semibold">Need help now? Call or text{" "}
+            <a href={`tel:${BUSINESS.phoneInternational}`} className="underline">{BUSINESS.phone}</a>
+          </p>
+        </div>
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
             You&apos;ll probably find it.

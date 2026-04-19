@@ -7,7 +7,7 @@ import RepairEnquiryForm from "./RepairEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Metal Detector Repair Sydney | Honest Minelab Triage | Freshwater",
+    "Metal Detector Repair Sydney | Minelab Triage",
   description:
     "Detector not working? We triage common Minelab issues at Freshwater Beach, Sydney. Honest about what we can and can't fix.",
 };

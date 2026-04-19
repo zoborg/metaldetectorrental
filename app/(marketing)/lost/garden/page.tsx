@@ -5,6 +5,7 @@ import SchemaService from "@/components/shared/SchemaService";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import { CheckCircle, XCircle } from "lucide-react";
+import { BUSINESS } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Lost Something in the Garden? | Metal Detector Hire Sydney",
@@ -44,6 +45,11 @@ export default function GardenPage() {
             { label: "Garden" },
           ]}
         />
+        <div className="mb-8 rounded-lg bg-surf-600 p-4 text-center text-white">
+          <p className="font-semibold">Need help now? Call or text{" "}
+            <a href={`tel:${BUSINESS.phoneInternational}`} className="underline">{BUSINESS.phone}</a>
+          </p>
+        </div>
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl md:text-5xl font-bold text-earth-900 mb-4">
             Gardens are workable.

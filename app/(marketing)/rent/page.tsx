@@ -10,7 +10,7 @@ import { detectors } from "@/lib/detectors";
 
 export const metadata: Metadata = {
   title:
-    "Rent a Metal Detector in Sydney | Minelab from $50 | Freshwater",
+    "Rent a Metal Detector Sydney | From $50/day",
   description:
     "Rent a Minelab metal detector in Sydney from $50/day. Three models for beach, gold prospecting and underwater. Pickup from Freshwater Surf Club with a free demo.",
 };

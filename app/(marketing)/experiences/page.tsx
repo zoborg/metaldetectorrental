@@ -10,7 +10,7 @@ import ExperienceEnquiryForm from "./ExperienceEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Beach Treasure Hunts Sydney | Freshwater Beach | Kids, Family & Corporate",
+    "Beach Treasure Hunts Sydney | Freshwater Beach",
   description:
     "Real metal detectors, buried treasure, actual digging. Kids birthday parties, family treasure hunts, and corporate team events on Freshwater Beach, Sydney.",
 };

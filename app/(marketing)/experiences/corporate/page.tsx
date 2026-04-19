@@ -9,7 +9,7 @@ import ExperienceEnquiryForm from "../ExperienceEnquiryForm";
 
 export const metadata: Metadata = {
   title:
-    "Corporate Team Event | Beach Treasure Hunt Sydney | Metal Detector Hire",
+    "Corporate Team Building Sydney | Beach Event",
   description:
     "An offsite people don't moan about. Metal detector treasure hunt for teams of 10-60 on Freshwater Beach. Crews, maps, leaderboard. From $800.",
 };
